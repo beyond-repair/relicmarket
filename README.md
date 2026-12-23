@@ -32,3 +32,9 @@ Left out on purpose: .env.production.local (database connection strings), cron-s
 - Contact email for everything: atomic.dream.labs@gmail.com.
 - Nothing goes live or is sent until Scrutinizer passes it. Reviews: beyond-repair/adl-operations, governance/REVIEWS.md.
 - Verified revenue across all products: $0.
+
+## Operating state checked Dec 23, 2026, about 2:03 AM ET (read-only)
+- This repository is public on GitHub. The line under the title saying "Private product repository" and the rule "Private repository. Keep it private" are out of date.
+- Live site https://relicmarket.vercel.app returns HTTP 200. The governance fixes passed at 12:30 AM ET and the live recheck passed at 1:12 AM ET, so the 12:05 AM ET live FAIL listed above is out of date.
+- The live home page says "Buying and selling are not open yet. Checkout is not switched on". /privacy, /terms, /policies, /robots.txt and /sitemap.xml return 200. /api/health returns ok, database up, payments "unconfigured", liveCharges false.
+- How it makes money: a platform commission on sales between sellers and buyers. It cannot earn today: there are no listings and payments are off.
